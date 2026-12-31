@@ -1,0 +1,25 @@
+Phase 2 added material textures from official Poly Haven assets. CC0:
+https://polyhaven.com/license
+https://polyhaven.com/a/white_plaster_02
+https://polyhaven.com/a/herringbone_parquet
+https://polyhaven.com/a/floor_tiles_02
+https://polyhaven.com/a/leafy_grass
+https://polyhaven.com/a/hexagonal_concrete_paving
+All remaining geometry/materials are original modeled/procedural concepts.
+Original geometry and most materials created specifically for Atria Villa.
+Only the following external texture assets are packed into the Blender source:
+- Oak Veneer 05 (diffuse, normal, roughness, 2K)
+  https://polyhaven.com/a/oak_veneer_05
+- Terlenka (diffuse, normal, roughness, 2K)
+  https://polyhaven.com/a/terlenka
+- Marble 01 (diffuse, normal, roughness, 2K)
+  https://polyhaven.com/a/marble_01
+
+License: Poly Haven CC0 (public-domain dedication), verified from
+https://polyhaven.com/license . No paid, unlicensed or unclear-license assets.
+Downloaded directly from official Poly Haven API and CDN. Each downloaded
+file's MD5 was checked against the official API file descriptor before use.
+
+The AI-generated photograph-like art-direction target is separate from the
+editable 3D geometry, does not depict a real house, and was not used as a
+texture or substituted for the actual Blender visualizations.

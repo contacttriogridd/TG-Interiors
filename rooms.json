@@ -1,0 +1,380 @@
+[
+  {
+    "id": "living",
+    "name": "Living room",
+    "floor": 0,
+    "rect": [
+      -5.5,
+      -4.5,
+      -0.65,
+      0.65
+    ],
+    "file": "living.jpg",
+    "description": "Warm timber media wall, upholstered seating, stone and photographed surface details.",
+    "initialYaw": -25,
+    "initialFov": 72
+  },
+  {
+    "id": "foyer",
+    "name": "Entry foyer",
+    "floor": 0,
+    "rect": [
+      -0.65,
+      -4.5,
+      2.18,
+      0.65
+    ],
+    "file": "foyer.jpg",
+    "description": "Ground-floor entry corridor and revised U-shaped concept stair.",
+    "initialYaw": 0,
+    "initialFov": 78
+  },
+  {
+    "id": "kitchen",
+    "name": "Kitchen & dining",
+    "floor": 0,
+    "rect": [
+      -5.5,
+      0.65,
+      -0.65,
+      4.5
+    ],
+    "file": "kitchen.jpg",
+    "description": "Kitchen worktop, cabinets, appliances, dining furniture and new rear daylight openings.",
+    "initialYaw": -32,
+    "initialFov": 75
+  },
+  {
+    "id": "study",
+    "name": "Study / home office",
+    "floor": 0,
+    "rect": [
+      2.18,
+      -4.5,
+      5.5,
+      0
+    ],
+    "file": "study.jpg",
+    "description": "Furnished compact office and front/side glazing.",
+    "initialYaw": 15,
+    "initialFov": 75
+  },
+  {
+    "id": "guest",
+    "name": "Guest bedroom",
+    "floor": 0,
+    "rect": [
+      2.18,
+      0,
+      5.5,
+      4.5
+    ],
+    "file": "guest.jpg",
+    "description": "Ground-floor guest room with bed, cabinet, private entrance and additional daylight.",
+    "initialYaw": 0,
+    "initialFov": 72
+  },
+  {
+    "id": "stair",
+    "name": "Stair mid-landing",
+    "floor": 0,
+    "rect": [
+      -0.65,
+      0.65,
+      1.4,
+      4.2
+    ],
+    "file": "stair.jpg",
+    "description": "Revised illustrated U-stair, separate upstairs hallway and gallery circulation; schematic geometry.",
+    "initialYaw": 135,
+    "initialFov": 82
+  },
+  {
+    "id": "landing",
+    "name": "Dedicated upstairs hallway",
+    "floor": 1,
+    "rect": [
+      -1.75,
+      -1,
+      2.48,
+      4.4
+    ],
+    "polygon": [
+      [
+        -1.75,
+        -1
+      ],
+      [
+        2.48,
+        -1
+      ],
+      [
+        2.48,
+        4.4
+      ],
+      [
+        1.4,
+        4.4
+      ],
+      [
+        1.4,
+        0.82
+      ],
+      [
+        -0.65,
+        0.82
+      ],
+      [
+        -0.65,
+        4.4
+      ],
+      [
+        -1.75,
+        4.4
+      ]
+    ],
+    "stairVoid": [
+      -0.65,
+      0.82,
+      1.4,
+      4.2
+    ],
+    "file": "landing.jpg",
+    "description": "Independent hall and gallery passages around enclosed stair aperture, with separate bedroom entrance doors.",
+    "initialYaw": 0,
+    "initialFov": 84
+  },
+  {
+    "id": "primary",
+    "name": "Primary bedroom / private door",
+    "floor": 1,
+    "rect": [
+      -5.5,
+      -3.55,
+      -1.75,
+      1
+    ],
+    "polygon": [
+      [
+        -5.5,
+        -3.55
+      ],
+      [
+        0,
+        -3.55
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        -1.75,
+        -1
+      ],
+      [
+        -1.75,
+        1
+      ],
+      [
+        -5.5,
+        1
+      ]
+    ],
+    "file": "primary.jpg",
+    "description": "L-shaped private bedroom, its own timber door opening onto the dedicated hallway. No staircase inside the room.",
+    "initialYaw": 0,
+    "initialFov": 74
+  },
+  {
+    "id": "bedroom",
+    "name": "Bedroom 2 / private door",
+    "floor": 1,
+    "rect": [
+      2.48,
+      -4.5,
+      5.5,
+      1
+    ],
+    "polygon": [
+      [
+        0,
+        -4.5
+      ],
+      [
+        5.5,
+        -4.5
+      ],
+      [
+        5.5,
+        1
+      ],
+      [
+        2.48,
+        1
+      ],
+      [
+        2.48,
+        -1
+      ],
+      [
+        0,
+        -1
+      ]
+    ],
+    "file": "bedroom.jpg",
+    "description": "L-shaped independent second bedroom, own door to hallway and no direct stair opening.",
+    "initialYaw": 0,
+    "initialFov": 74
+  },
+  {
+    "id": "family",
+    "name": "Family lounge",
+    "floor": 1,
+    "rect": [
+      -5.5,
+      1,
+      -1.75,
+      4.5
+    ],
+    "file": "family.jpg",
+    "description": "Upper family lounge with separate gallery entrance and rear/west daylight.",
+    "initialYaw": -30,
+    "initialFov": 75
+  },
+  {
+    "id": "bath",
+    "name": "Bath & storage",
+    "floor": 1,
+    "rect": [
+      2.48,
+      1,
+      5.5,
+      4.5
+    ],
+    "file": "bath.jpg",
+    "description": "Separate door to right gallery, shower privacy glass, vanity, bathroom fixtures and high window.",
+    "initialYaw": 10,
+    "initialFov": 78
+  },
+  {
+    "id": "balcony",
+    "name": "Upper balcony",
+    "floor": 1,
+    "rect": [
+      -5.5,
+      -5.55,
+      0,
+      -3.55
+    ],
+    "file": "balcony.jpg",
+    "description": "Primary suite terrace with glass railing and outdoor seating overlooking the revised landscaped plot.",
+    "initialYaw": -90,
+    "initialPitch": -8,
+    "initialFov": 82
+  },
+  {
+    "id": "outside",
+    "name": "Front entrance & compound gate",
+    "floor": -1,
+    "rect": null,
+    "sitePosition": [
+      0.4,
+      -10.05
+    ],
+    "file": "outside.jpg",
+    "description": "Full fa\u00e7ade from inside the gated compound, landscaped entrance with new boundaries.",
+    "initialYaw": 0,
+    "initialPitch": 15,
+    "initialFov": 86
+  },
+  {
+    "id": "left",
+    "name": "Left elevation (raised viewpoint)",
+    "floor": -1,
+    "rect": null,
+    "sitePosition": [
+      -11.85,
+      -0.65
+    ],
+    "file": "left.jpg",
+    "description": "Distinct raised exterior view looking east at the west fa\u00e7ade, side pool and compound.",
+    "initialYaw": 90,
+    "initialPitch": 0,
+    "initialFov": 85
+  },
+  {
+    "id": "pool",
+    "name": "Pool terrace & left garden",
+    "floor": -1,
+    "rect": null,
+    "sitePosition": [
+      -6.55,
+      3.02
+    ],
+    "file": "pool.jpg",
+    "description": "Inside the compound, view of the modeled 2.7 \u00d7 6.8m concept swimming pool, coping, water and west fa\u00e7ade.",
+    "initialYaw": -174,
+    "initialPitch": -10,
+    "initialFov": 83
+  },
+  {
+    "id": "right",
+    "name": "Right elevation (raised viewpoint)",
+    "floor": -1,
+    "rect": null,
+    "sitePosition": [
+      11.85,
+      -0.65
+    ],
+    "file": "right.jpg",
+    "description": "Distinct raised exterior view looking west at the right fa\u00e7ade and parking bay.",
+    "initialYaw": -90,
+    "initialPitch": 0,
+    "initialFov": 85
+  },
+  {
+    "id": "parking",
+    "name": "Side parking & vehicle gate",
+    "floor": -1,
+    "rect": null,
+    "sitePosition": [
+      7.37,
+      -5.75
+    ],
+    "file": "parking.jpg",
+    "description": "Within the compound, 2.9m paved parking bay and original generic modeled vehicle.",
+    "initialYaw": 0,
+    "initialPitch": -5,
+    "initialFov": 82
+  },
+  {
+    "id": "rear",
+    "name": "Rear garden / fa\u00e7ade",
+    "floor": -1,
+    "rect": null,
+    "sitePosition": [
+      0,
+      9.9
+    ],
+    "file": "rear.jpg",
+    "description": "Actual rear fa\u00e7ade with new windows, patio and compound boundary.",
+    "initialYaw": 180,
+    "initialPitch": 17,
+    "initialFov": 88
+  },
+  {
+    "id": "elevated",
+    "name": "Elevated overview (virtual drone)",
+    "floor": -1,
+    "rect": null,
+    "sitePosition": [
+      0,
+      -7.5
+    ],
+    "file": "elevated.jpg",
+    "description": "Actual elevated panoramic camera showing villa, compound, pool and parking; virtual vantage, not an accessible rooftop.",
+    "initialYaw": 0,
+    "initialPitch": -37,
+    "initialFov": 91
+  }
+]
